@@ -10,7 +10,7 @@
 
 - 📫 How to reach me **rohitsinghngh@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1TyWd5k8UWvIme6DyZpGT1bnnuQ9EDYkm/view?usp=share_link](https://drive.google.com/file/d/1TyWd5k8UWvIme6DyZpGT1bnnuQ9EDYkm/view?usp=share_link)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1TyWd5k8UWvIme6DyZpGT1bnnuQ9EDYkm/view?usp=share_link](https://drive.google.com/file/d/1IBJhqF0wfKt4xI58zZeiNvPmE696Ator/view?usp=sharing)
 
 - ⚡ Fun fact **I like animes more than movies**
 
