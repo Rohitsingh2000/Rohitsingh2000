@@ -6,7 +6,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Rohitsingh2000](https://github.com/Rohitsingh2000)
 
-- 💬 Ask me about **react, java, spring**
+- 💬 Ask me about **.NET, Java, AWS**
 
 - 📫 How to reach me **rohitsinghngh@gmail.com**
 
